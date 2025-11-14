@@ -1,50 +1,55 @@
 # Modern C++ Algorithms and Systems Portfolio
 
-This repository contains a curated collection of modern C++ projects demonstrating algorithms, data structures, simulations, pattern recognition, graph search, and systems programming.
-Each folder is a self-contained implementation focused on clarity, performance, and core algorithmic thinking.
+This repository contains a curated collection of modern C++17 projects demonstrating core computer science concepts through practical, performance-oriented implementations.  
+The portfolio highlights strong abilities in algorithms, data structures, simulations, pattern recognition, graph search, and systems programming.  
+Each folder contains a self-contained, production-quality implementation focused on clarity, modular design, and efficient algorithmic thinking.
+
+## Skills Demonstrated
+
+- Advanced C++17 programming (templates, RAII, STL, custom data structures)
+- Algorithm design (graph search, backtracking, heuristics, divide-and-conquer)
+- Data structures (trees, heaps, vectors, priority queues, kd-trees, linked lists)
+- Computational geometry and spatial indexing
+- Performance optimization and asymptotic analysis
+- Discrete event simulation and system modeling
+- Object-oriented design, polymorphism, and clean architecture
+- Memory management, resource ownership, and safe abstractions
+- File handling, binary encoding, compression algorithms
+- Clean, modular, readable engineering-level code
 
 ## Project Overview
 
 ### game-of-life
-
-Implementation of Conway's Game of Life with a clean simulation loop, neighbor counting, and state updates on a 2D grid.
+Implementation of Conway's Game of Life with a clean simulation loop, neighbor counting, and efficient state updates on a 2D grid.
 
 ### hangman-terminal-game
-
-Two STL-driven programs: a word-chain solver using BFS and an adaptive Hangman variant that partitions word families with sets and maps.
+Two STL-driven programs:  
+- Word-chain solver using breadth-first search  
+- Adaptive “evil hangman” variant that partitions word families using sets and maps
 
 ### travelling-salesman-solver
-
-Greedy heuristics for the Traveling Salesman Problem using a custom circular linked list and explicit memory management.
+Greedy heuristics for the Traveling Salesman Problem implemented with a custom circular linked list and explicit memory management.
 
 ### robots-game
-
-Refactoring of a classic terminal game using inheritance, virtual functions, and polymorphic storage of game entities.
+Refactored terminal game using inheritance, virtual functions, and polymorphic storage for game entities.
 
 ### boggle-search-solver
-
-Backtracking solver that finds all valid words on a Boggle board using recursion, pruning, and dictionary lookups.
+Recursive backtracking solver that finds all valid words on a Boggle board using pruning, DFS search, and dictionary lookups.
 
 ### ecosystem-simulation
-
-Discrete event simulation of fish population dynamics built on custom template-based containers (MyVector and MyPriorityQueue).
+Discrete event simulation of fish population dynamics using custom template-based containers.
 
 ### collinear-point-detection
-
-Efficient detection of maximal collinear point segments using both a brute-force method and a faster slope-sorting algorithm.
+Computational geometry project detecting maximal collinear point segments via brute-force and optimized slope-sorting algorithms.
 
 ### trailblazer-graph-search
-
-Implementations of DFS, BFS, Dijkstra, and A* on grid-based environments with visualization of explored paths.
+Implementations of DFS, BFS, Dijkstra, and A* pathfinding algorithms on grid-based worlds, including visualized exploration.
 
 ### huffman-coding
-
-Complete Huffman compressor: frequency analysis, tree construction, encoding table generation, and binary encoding/decoding.
+Full Huffman compression pipeline: frequency analysis, tree construction, encoding table generation, and binary encoding/decoding.
 
 ### kd-trees
-
-Template-based kd-tree supporting efficient nearest-neighbor search in k-dimensional space.
+Generic template-based kd-tree supporting efficient k-dimensional nearest-neighbor search using recursive partitioning.
 
 ### cpp-algorithmic-challenges
-
-A set of smaller algorithmic problems focusing on STL usage, problem solving, and clear modular design.
+Collection of smaller C++ algorithmic exercises emphasizing STL mastery, problem solving, and modular design.
