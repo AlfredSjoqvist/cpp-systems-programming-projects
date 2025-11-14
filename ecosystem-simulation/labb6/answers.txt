@@ -1,0 +1,53 @@
+
+eventQueue är en priority queue som används i destruktorn för 'Simulation' objekt, samt i dess funktioner 'run()' och 'scheduleEvent()'. Syftet med eventQueue är att hålla reda på alla händelser under simulationens gång, exempelvis hatch- eller harvest-event.
+
+allTheFish är en vektor innehållande hela fisk-populationen. Den används i destruktorn för 'Simulation' objekt. Den hittas även i 'harvestTonnageNow()' och 'addFish()'. Syftet med allTheFish är lagra alla fiskar så att de kan sökas genom när t.ex fångst genomförs.
+
+
+DYNAMISK MINNESALLOKERING:
+	Fish
+		Allokeras i hatchEvent()
+		
+		Deallokeras (på många platser p.g.a att de fångats) i spawnEvent(), 			matureEvent() och deathEvent() och i destruktorn
+		för Simulation objekt. Döda fiskar deallokeras i harvestTonnageNow().
+		
+	Event
+		(subklasser av Event) Allokeras (av varandra) i hatchEvent(), spawnEvent(), 			matureEvent(), harvestEvent() & printEvent()
+		
+		Detta då t.ex harvestEvent() exekverar fångsten av fisk och sedan schemalägger/
+		allokerar nästa harvestEvent() enligt HARVET_PERIOD konstanten i config.h.
+		
+		Deallokeras i Simulation objektens run() metod i takt med att eventQueue
+		betas av.
+		
+		
+
+
+Fiskbeståndet kollapsar inte, men gör det om man ökar LANDING med 10k:
+	Par 1:
+		MIN_CATCHABLE_AGE = 300
+		LANDING = 80000
+		
+	Par 2:
+		LANDING = 45000
+		MIN_CATCHABLE_AGE = 50
+		
+	Par 3:
+		MIN_CATCHABLE_AGE = 210
+		LANDING = 55000
+Fiskbeståndets hållbarhet påverkas av bägge parametrar. Populationen riskerar att kollapsa om mängden fångad fisk är för hög, eller om man tillåter att fiskarna fångas vid för liten ålder.
+
+Hittande inga minnesluckor enligt punkt 3.
+
+
+
+Sista jämförelse (default config):
+
+	Med push_back constant time:
+		12 sekunder
+		
+	Med push_back O(N):
+		Väldigt lång tid
+	
+
+
